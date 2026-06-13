@@ -1,4 +1,6 @@
 # Custom Win32 PE Image Loader
+**Disclaimer**
+This project is intended for educational and personal use only. The author is not responsible for any misuse, damage, or illegal activities arising from the use of this code. Use at your own risk.
 
 An educational project focused on Windows Internals and the anatomy of Portable Executable (PE) files. This code implements a custom memory loader that manually maps and executes a DLL file directly within the process's virtual address space, bypassing standard system APIs.
 
